@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VyaparAI - Inventory</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>VyaparAI</h1>
+    <h2>Inventory Management Dashboard</h2>
+    
+<div class="dashboard">
+
+    <div class="card">
+        <h3>Total Products</h3>
+        <p id="totalProducts">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Stock</h3>
+        <p id="totalStock">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Low Stock</h3>
+        <p id="lowStock">0</p>
+    </div>
+
+</div>
+
+
+<div class="products">
+
+    <h2>Product Inventory</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search product..."
+    >
+
+    <button id="addProductBtn">
+        + Add Product
+    </button>
+    
+<form id="productForm">
+
+    <h3>Add New Product</h3>
+
+    <label>Product ID</label>
+    <input type="text" id="productId"
+    placeholder="Enter Product ID" required>
+
+    <label>Product Name</label>
+    <input type="text" id="productName"
+    placeholder="Enter Product Name" required>
+
+    <label>Category</label>
+    <input type="text" id="category"
+    placeholder="Enter Category" required>
+
+    <label>Selling Price</label>
+    <input type="number" id="price"
+    placeholder="Enter Price" min="0" required>
+
+    <label>Current Stock</label>
+    <input type="number" id="stock"
+    placeholder="Enter Stock Quantity" min="0" required>
+
+    <label>Reorder Level</label>
+    <input type="number" id="reorderLevel"
+    placeholder="Enter Reorder Level" min="0" required>
+
+    <button type="submit">Save Product</button>
+
+</form>
+
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Product ID</th>
+                <th>Product Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="productTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

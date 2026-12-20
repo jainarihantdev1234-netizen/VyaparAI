@@ -1,0 +1,175 @@
+{
+    "data_source": "synthetic",
+    "summary": {
+        "total_sales": 7760.0,
+        "gross_profit": 2175.0,
+        "total_quantity_sold": 140,
+        "unique_products": 10,
+        "sales_records": 50,
+        "gross_profit_margin": 28.03
+    },
+    "product_analysis": [
+        {
+            "product_id": "P008",
+            "product_name": "Antiseptic Liquid",
+            "quantity_sold": 27,
+            "total_sales": 2295,
+            "gross_profit": 540
+        },
+        {
+            "product_id": "P001",
+            "product_name": "Bandage",
+            "quantity_sold": 19,
+            "total_sales": 380,
+            "gross_profit": 152
+        },
+        {
+            "product_id": "P002",
+            "product_name": "Cotton",
+            "quantity_sold": 19,
+            "total_sales": 950,
+            "gross_profit": 285
+        },
+        {
+            "product_id": "P006",
+            "product_name": "Disposable Mask Pack",
+            "quantity_sold": 19,
+            "total_sales": 855,
+            "gross_profit": 285
+        },
+        {
+            "product_id": "P005",
+            "product_name": "Adhesive Bandage Pack",
+            "quantity_sold": 17,
+            "total_sales": 595,
+            "gross_profit": 170
+        },
+        {
+            "product_id": "P007",
+            "product_name": "ORS Sachet",
+            "quantity_sold": 10,
+            "total_sales": 220,
+            "gross_profit": 70
+        },
+        {
+            "product_id": "P010",
+            "product_name": "Crepe Bandage",
+            "quantity_sold": 9,
+            "total_sales": 585,
+            "gross_profit": 153
+        },
+        {
+            "product_id": "P004",
+            "product_name": "Sanitizer",
+            "quantity_sold": 8,
+            "total_sales": 680,
+            "gross_profit": 200
+        },
+        {
+            "product_id": "P009",
+            "product_name": "Glucose Powder",
+            "quantity_sold": 8,
+            "total_sales": 600,
+            "gross_profit": 160
+        },
+        {
+            "product_id": "P003",
+            "product_name": "Thermometer",
+            "quantity_sold": 4,
+            "total_sales": 600,
+            "gross_profit": 160
+        }
+    ],
+    "daily_analysis": [
+        {
+            "sale_date": "2026-12-01",
+            "total_sales": 205,
+            "gross_profit": 63
+        },
+        {
+            "sale_date": "2026-12-02",
+            "total_sales": 331,
+            "gross_profit": 100
+        },
+        {
+            "sale_date": "2026-12-03",
+            "total_sales": 770,
+            "gross_profit": 210
+        },
+        {
+            "sale_date": "2026-12-04",
+            "total_sales": 340,
+            "gross_profit": 80
+        },
+        {
+            "sale_date": "2026-12-05",
+            "total_sales": 555,
+            "gross_profit": 139
+        },
+        {
+            "sale_date": "2026-12-06",
+            "total_sales": 615,
+            "gross_profit": 148
+        },
+        {
+            "sale_date": "2026-12-07",
+            "total_sales": 790,
+            "gross_profit": 215
+        },
+        {
+            "sale_date": "2026-12-08",
+            "total_sales": 277,
+            "gross_profit": 67
+        },
+        {
+            "sale_date": "2026-12-09",
+            "total_sales": 180,
+            "gross_profit": 62
+        },
+        {
+            "sale_date": "2026-12-10",
+            "total_sales": 560,
+            "gross_profit": 170
+        },
+        {
+            "sale_date": "2026-12-11",
+            "total_sales": 375,
+            "gross_profit": 121
+        },
+        {
+            "sale_date": "2026-12-12",
+            "total_sales": 400,
+            "gross_profit": 108
+        },
+        {
+            "sale_date": "2026-12-13",
+            "total_sales": 775,
+            "gross_profit": 195
+        },
+        {
+            "sale_date": "2026-12-14",
+            "total_sales": 450,
+            "gross_profit": 153
+        },
+        {
+            "sale_date": "2026-12-15",
+            "total_sales": 386,
+            "gross_profit": 109
+        },
+        {
+            "sale_date": "2026-12-16",
+            "total_sales": 156,
+            "gross_profit": 51
+        },
+        {
+            "sale_date": "2026-12-17",
+            "total_sales": 290,
+            "gross_profit": 77
+        },
+        {
+            "sale_date": "2026-12-18",
+            "total_sales": 305,
+            "gross_profit": 107
+        }
+    ]
+}

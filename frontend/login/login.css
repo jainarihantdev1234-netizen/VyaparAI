@@ -14,11 +14,6 @@ body {
 h1 {
     color: darkblue;
 }
-
-h2 {
-    color: #333333;
-}
-
 p {
     color: gray;
 }
@@ -31,7 +26,7 @@ input {
 }
 button {
     width: 100%;
-    background-color: #191a19;
+   background-color: #0E1F4E;
     color: white;
     padding: 12px 30px;
     border: none;
@@ -41,14 +36,15 @@ button {
 }
 
 button:hover {
-    background-color: #1d4ed8;
+    background-color: #019AA4;
+    color: #0E1F4E;
     transform: translateY(-2px);
 }
 button:active {
     transform: translateY(0);
 }
 .login-card {
-    background-color: white;
+    background-color: #F7F7F7;
     width: 90%;
     max-width: 400px;
     padding: 30px;
@@ -62,16 +58,15 @@ button:active {
     margin-bottom: 20px;
 }
 input:focus {
-    outline: none;
-    border-color: #2563eb;
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    border-color: #019AA4;
+    box-shadow: 0 0 0 3px rgba(1, 154, 164, 0.15);
 }
 h1 {
     text-align: center;
     font-size: 32px;
 }
-
-h2 {
+    h2 {
+    color: #0E1F4E;
     font-size: 24px;
     margin-bottom: 8px;
 }
@@ -79,4 +74,10 @@ h2 {
 label {
     font-size: 14px;
     font-weight: 600;
+}
+.logo {
+    width: 100%;
+    max-width: 280px;
+    display: block;
+    margin: 0 auto 20px;
 }

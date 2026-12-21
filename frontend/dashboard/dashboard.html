@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VyaparAI - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <img src="../assets/VyaparAI-logo.png"
+                 alt="VyaparAI" class="logo">
+
+           <nav>
+    <a href="dashboard.html" class="active-link">Dashboard</a>
+    <a href="#">Inventory</a>
+    <a href="#">Analytics</a>
+    <a href="#">AI Forecasts</a>
+    <a href="#">Settings</a>
+    <a href="../login/login.html" class="logout">Logout</a>
+</nav>
+        </aside>
+
+       <header class="navbar">
+    <button id="menuToggle" class="menu-toggle"
+            type="button" aria-label="Toggle menu"
+            aria-expanded="false" aria-controls="sidebar">
+        ☰
+    </button>
+
+    <h2>Dashboard</h2>
+    <div class="user-profile">
+    <div class="avatar">S</div>
+
+    <div class="user-info">
+    <span id="userName">Shop Owner</span>
+    <small id="userRole">Administrator</small>
+</div>
+</div>
+</header>
+
+        <main class="main-content">
+
+            <h1>Business Overview</h1>
+            <p>Monitor your business performance.</p>
+            <div id="loading" class="loader"></div>
+            <p id="errorMessage" role="alert"></p>
+
+            <!-- Summary Cards -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <h3>Total Sales</h3>
+                    <h2 id="totalSales">--</h2>
+                    <p class="positive">↑ 12% from last week</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Products</h3>
+                   <h2 id="totalProducts">--</h2>
+                    <p>In inventory</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Low Stock</h3>
+                    <h2 id="lowStock">--</h2>
+                    <p class="negative">Needs attention</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Forecast Sales</h3>
+                    <h2 id="forecastSales">--</h2>
+                    <p>Next 7 days</p>
+                </div>
+
+            </div>
+
+            <!-- Chart and AI Insights -->
+           <div class="dashboard-grid">
+
+    <div class="chart-container">
+        <h2>Weekly Sales Overview</h2>
+        <canvas id="salesChart"></canvas>
+    </div>
+
+    <section class="ai-panel">
+        <h2>✦ AI Business Insights</h2>
+        <div id="insightsContainer"></div>
+    </section>
+
+</div>
+
+                    <div class="insight">
+                        <h3>Demand Forecast</h3>
+                        <p>Product demand is expected to increase by 15% next week.</p>
+                    </div>
+
+                    <div class="insight">
+                        <h3>Stock Alert</h3>
+                        <p>12 products are approaching their minimum stock level.</p>
+                    </div>
+
+                    <div class="insight">
+                        <h3>Sales Trend</h3>
+                        <p>Weekend sales are higher than weekday sales.</p>
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

@@ -24,7 +24,15 @@ loginForm.addEventListener("submit", function (event) {
         message.textContent = "Password must contain at least 8 characters.";
         message.style.color = "red";
     } else {
-        message.textContent = "Form validated successfully!";
-        message.style.color = "green";
+        const user = {
+    name: "Shop Owner",
+    role: "Administrator",
+    shopName: "Demo Store"
+};
+
+sessionStorage.setItem("demoUser", JSON.stringify(user));
+
+window.location.href = "../dashboard/dashboard.html";
+        window.location.href = "../dashboard/dashboard.html";
     }
 });

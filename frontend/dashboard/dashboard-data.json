@@ -1,0 +1,30 @@
+{
+    "totalSales": 45000,
+    "totalProducts": 250,
+    "lowStock": 12,
+    "forecastSales": 52000,
+
+    "weeklySales": {
+        "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+        "values": [4000, 6500, 5200, 7800, 6000, 8500, 7000]
+    },
+
+    "insights": [
+        {
+            "title": "Demand Forecast",
+            "description": "Product demand is expected to increase by 15% next week."
+        },
+        {
+            "title": "Stock Alert",
+            "description": "12 products are approaching their minimum stock level."
+        },
+        {
+            "title": "Sales Trend",
+            "description": "Weekend sales are higher than weekday sales."
+        },
+        {
+            "title": "Inventory Update",
+            "description": "Five products have been restocked."
+        }
+    ]
+}

@@ -46,7 +46,7 @@ VyaparAI/
 │   ├── login/             # Vaibhav
 │   ├── dashboard/         # Vaibhav
 │   ├── inventory/         # Eshu
-│   ├── analytics/         # Arihant
+│   ├── analytics/         # Vaibhav
 │   └── assets/            # Shared images and CSS
 ├── backend/               # Eshu
 ├── ai-service/            # Arihant

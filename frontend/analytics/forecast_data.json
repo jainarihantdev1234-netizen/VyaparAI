@@ -1,0 +1,74 @@
+{
+    "data_source": "synthetic",
+    "model": "Moving Average",
+    "window_size": 7,
+    "forecast_days": 7,
+    "forecast_start": "2026-12-19",
+    "forecast_end": "2026-12-25",
+    "summary": {
+        "total_products": 10,
+        "predicted_total_demand": 57.0
+    },
+    "product_forecasts": [
+        {
+            "product_id": "P001",
+            "product_name": "Bandage",
+            "predicted_daily_demand": 1.57,
+            "predicted_weekly_demand": 11.0
+        },
+        {
+            "product_id": "P006",
+            "product_name": "Disposable Mask Pack",
+            "predicted_daily_demand": 1.57,
+            "predicted_weekly_demand": 11.0
+        },
+        {
+            "product_id": "P005",
+            "product_name": "Adhesive Bandage Pack",
+            "predicted_daily_demand": 1.14,
+            "predicted_weekly_demand": 8.0
+        },
+        {
+            "product_id": "P008",
+            "product_name": "Antiseptic Liquid",
+            "predicted_daily_demand": 0.86,
+            "predicted_weekly_demand": 6.0
+        },
+        {
+            "product_id": "P007",
+            "product_name": "ORS Sachet",
+            "predicted_daily_demand": 0.86,
+            "predicted_weekly_demand": 6.0
+        },
+        {
+            "product_id": "P010",
+            "product_name": "Crepe Bandage",
+            "predicted_daily_demand": 0.71,
+            "predicted_weekly_demand": 5.0
+        },
+        {
+            "product_id": "P002",
+            "product_name": "Cotton",
+            "predicted_daily_demand": 0.57,
+            "predicted_weekly_demand": 4.0
+        },
+        {
+            "product_id": "P009",
+            "product_name": "Glucose Powder",
+            "predicted_daily_demand": 0.57,
+            "predicted_weekly_demand": 4.0
+        },
+        {
+            "product_id": "P003",
+            "product_name": "Thermometer",
+            "predicted_daily_demand": 0.29,
+            "predicted_weekly_demand": 2.0
+        },
+        {
+            "product_id": "P004",
+            "product_name": "Sanitizer",
+            "predicted_daily_demand": 0.0,
+            "predicted_weekly_demand": 0.0
+        }
+    ]
+}

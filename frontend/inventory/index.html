@@ -1,112 +1,225 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>VyaparAI - Inventory</title>
-
+    <title>VyaparAI - Inventory Management</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <h1>VyaparAI</h1>
-    <h2>Inventory Management Dashboard</h2>
-    
-<div class="dashboard">
+<div class="app-container">
 
-    <div class="card">
-        <h3>Total Products</h3>
-        <p id="totalProducts">0</p>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <img src="logo.jpeg" alt="VyaparAI Logo">
+        </div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link">
+                <span>⌂</span> Dashboard
+            </a>
+            <a href="#" class="nav-link active">
+                <span>▣</span> Inventory
+            </a>
+            <a href="#" class="nav-link">
+                <span>▤</span> Sales
+            </a>
+            <a href="#" class="nav-link">
+                <span>▥</span> Analytics
+            </a>
+            <a href="#" class="nav-link">
+                <span>▧</span> Reports
+            </a>
+            <a href="#" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="workspace">
+
+        <!-- Inventory Main Section -->
+        <main class="main-content">
+
+            <header class="page-header">
+                <h1>Inventory Management</h1>
+                <p>Manage your medical shop products, stock, and details in one place.</p>
+            </header>
+
+            <!-- Dashboard Cards -->
+            <section class="dashboard">
+
+                <div class="card">
+                    <div class="card-icon">✚</div>
+                    <div>
+                        <p>Total Products</p>
+                        <h2 id="totalProducts">0</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">▣</div>
+                    <div>
+                        <p>Total Stock</p>
+                        <h2 id="totalStock">0</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon warning-icon">⚠</div>
+                    <div>
+                        <p>Low Stock</p>
+                        <h2 id="lowStock">0</h2>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Search and Filter -->
+            <section class="toolbar">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="⌕  Search by name or ID..."
+                >
+
+                <select id="stockFilter">
+                    <option value="all">All Stock Status</option>
+                    <option value="in-stock">In Stock</option>
+                    <option value="low-stock">Low Stock</option>
+                    <option value="out-of-stock">Out of Stock</option>
+                </select>
+
+                <button type="button" id="addProductBtn">
+                    + Add Product
+                </button>
+
+            </section>
+
+            <!-- Product Table -->
+            <section class="table-section">
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product ID</th>
+                                <th>Product Name</th>
+                                <th>Batch No.</th>
+                                <th>Expiry Date</th>
+                                <th>Cost Price</th>
+                                <th>Selling Price</th>
+                                <th>Stock</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="productTable">
+                            <!-- Products will be added using JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Add Product Side Panel -->
+        <aside id="productFormPanel" class="form-panel hidden">
+
+            <div class="panel-header">
+                <h2 id="formTitle">Add Product</h2>
+                <button type="button" id="closeFormBtn"
+                        class="close-btn" aria-label="Close">×</button>
+            </div>
+
+            <form id="productForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="productId">Product ID</label>
+                        <input type="text" id="productId"
+                               placeholder="e.g., P009" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productName">Product Name</label>
+                        <input type="text" id="productName"
+                               placeholder="e.g., Paracetamol" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="">Select category</option>
+                            <option value="First Aid">First Aid</option>
+                            <option value="Wellness">Wellness</option>
+                            <option value="Hygiene">Hygiene</option>
+                            <option value="Devices">Devices</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="batchNumber">Batch Number</label>
+                        <input type="text" id="batchNumber"
+                               placeholder="e.g., B2409">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="expiryDate">Expiry Date</label>
+                        <input type="date" id="expiryDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="costPrice">Cost Price (₹)</label>
+                        <input type="number" id="costPrice"
+                               min="0" step="0.01"
+                               placeholder="e.g., 25" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="price">Selling Price (₹)</label>
+                        <input type="number" id="price"
+                               min="0" step="0.01"
+                               placeholder="e.g., 35" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="stock">Current Stock</label>
+                        <input type="number" id="stock"
+                               min="0" placeholder="e.g., 100" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reorderLevel">Reorder Level</label>
+                        <input type="number" id="reorderLevel"
+                               min="0" placeholder="e.g., 10" required>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" id="cancelFormBtn"
+                            class="cancel-btn">Cancel</button>
+                    <button type="submit" id="saveProductBtn">
+                        Save Product
+                    </button>
+                </div>
+
+            </form>
+        </aside>
+
     </div>
-
-    <div class="card">
-        <h3>Total Stock</h3>
-        <p id="totalStock">0</p>
-    </div>
-
-    <div class="card">
-        <h3>Low Stock</h3>
-        <p id="lowStock">0</p>
-    </div>
-
 </div>
-
-
-<div class="products">
-
-    <h2>Product Inventory</h2>
-
-    <input
-        type="text"
-        id="searchInput"
-        placeholder="Search product..."
-    >
-
-    <button id="addProductBtn">
-        + Add Product
-    </button>
-    
-<form id="productForm">
-
-    <h3>Add New Product</h3>
-
-    <label>Product ID</label>
-    <input type="text" id="productId"
-    placeholder="Enter Product ID" required>
-
-    <label>Product Name</label>
-    <input type="text" id="productName"
-    placeholder="Enter Product Name" required>
-
-    <label>Category</label>
-    <input type="text" id="category"
-    placeholder="Enter Category" required>
-
-    <label>Selling Price</label>
-    <input type="number" id="price"
-    placeholder="Enter Price" min="0" required>
-
-    <label>Current Stock</label>
-    <input type="number" id="stock"
-    placeholder="Enter Stock Quantity" min="0" required>
-
-    <label>Reorder Level</label>
-    <input type="number" id="reorderLevel"
-    placeholder="Enter Reorder Level" min="0" required>
-
-    <button type="submit">Save Product</button>
-
-</form>
-
-
-    <table>
-
-        <thead>
-            <tr>
-                <th>Product ID</th>
-                <th>Product Name</th>
-                <th>Category</th>
-                <th>Price</th>
-                <th>Stock</th>
-                <th>Status</th>
-                <th>Action</th>
-            </tr>
-        </thead>
-
-        <tbody id="productTable">
-
-        </tbody>
-
-    </table>
-
-</div>
-
 
 <script src="script.js"></script>
-</body>
 
+</body>
 </html>
